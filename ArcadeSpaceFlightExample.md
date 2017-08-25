@@ -1,5 +1,6 @@
-# ArcadeSpaceFlightExample
 Simple example of arcade style space sim flight physics.
+
+![](http://i.imgur.com/gAT7bMP.png)
 
 ## Controls
 
