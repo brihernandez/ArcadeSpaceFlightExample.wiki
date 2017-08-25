@@ -1,4 +1,4 @@
-Simple example of arcade style space sim flight physics.
+# Arcade Space Flight Physics Example 
 
 ![](http://i.imgur.com/gAT7bMP.png)
 
