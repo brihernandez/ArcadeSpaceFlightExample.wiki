@@ -2,6 +2,10 @@ Simple example of arcade style space sim flight physics.
 
 ![](http://i.imgur.com/gAT7bMP.png)
 
+## Installation
+
+Either clone the repository and open the folder in Unity, or [download it in package form if you'd like here](./Packages/.ArcadeSpaceFlightExample.unitypackage)
+
 ## Controls
 
 There are two control modes supported. The first is **mouse flight** and the second is **traditional**. They can be toggled by checking the "Use Mouse Input" property on the ShipInput component.
